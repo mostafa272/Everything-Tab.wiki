@@ -30,7 +30,11 @@ Now we explain about CSS classes are used in Everything Tab :
 
 ## Installation
 
-Upload the Widget Everything Tab plugin to your blog, Activate it.                        
+Upload the Widget Everything Tab plugin to your blog, Activate it.                       
+                  
+## Demo                          
+                    
+https://github.com/mostafa272/Everything-Tab/wiki/Demo                      
 
 ## Donate to support us                                     
                                                                    
