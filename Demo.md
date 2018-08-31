@@ -1,4 +1,4 @@
-![](https://github.com/mostafa272/Everything-Tab/blob/master/screenshot-1.png)                       
+![](https://github.com/mostafa272/Everything-Tab/blob/master/screenshot-1.png)                                                 
                                
 ![](https://github.com/mostafa272/Everything-Tab/blob/master/screenshot-2.png)                                 
                                   
